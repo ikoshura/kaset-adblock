@@ -12,12 +12,12 @@
 
 <table>
   <tr>
-    <th>YouTube Music</th>
-    <th>YouTube</th>
+    <th><img src="docs/heading-music.svg" alt="" width="183" height="34"></th>
+    <th><img src="docs/heading-video.svg" alt="" width="114" height="34"></th>
   </tr>
   <tr>
-    <td><img src="docs/screenshot-ytm.png" alt="Kaset YouTube Music screenshot"></td>
-    <td><img src="docs/screenshot-yt.png" alt="Kaset YouTube screenshot"></td>
+    <td><img src="docs/screenshot-ytm.png" alt=""></td>
+    <td><img src="docs/screenshot-yt.png" alt=""></td>
   </tr>
 </table>
 

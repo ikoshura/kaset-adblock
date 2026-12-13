@@ -10,6 +10,17 @@
   </a>
 </p>
 
+<table>
+  <tr>
+    <th>YouTube Music</th>
+    <th>YouTube</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshot-ytm.png" alt="Kaset YouTube Music screenshot"></td>
+    <td><img src="docs/screenshot-yt.png" alt="Kaset YouTube screenshot"></td>
+  </tr>
+</table>
+
 <hr>
 
 <h2>Installation</h2>

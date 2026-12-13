@@ -14,12 +14,12 @@
   <tr>
     <th>
       <a href="https://github.com/ikoshura/kaset-adblock/releases/latest/download/kaset-music-adblock.zip">
-        <img src="docs/heading-music.svg?v=2" alt="" width="183" height="34">
+        <img src="docs/heading-music-v2.svg" alt="" width="183" height="34">
       </a>
     </th>
     <th>
       <a href="https://github.com/ikoshura/kaset-adblock/releases/latest/download/kaset-video-adblock.zip">
-        <img src="docs/heading-video.svg?v=2" alt="" width="114" height="34">
+        <img src="docs/heading-video-v2.svg" alt="" width="114" height="34">
       </a>
     </th>
   </tr>
